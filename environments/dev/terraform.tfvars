@@ -1,3 +1,6 @@
-aws_region  = "ap-south-1"
-environment = "dev"
-
+allowed_ssh_cidr = "3.7.71.136/32"
+vpc_name         = "terraform-dev-vpc"
+vpc_cidr         = "10.0.0.0/16"
+aws_region       = "ap-south-1"
+environment      = "dev"
+s3_bucket_name   = "s3-bucket-terraform-practice-abcd-1234"
