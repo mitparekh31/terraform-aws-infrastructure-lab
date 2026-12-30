@@ -1,6 +1,15 @@
+# Terraform
 .terraform/
 *.tfstate
 *.tfstate.*
 *.tfplan
-*.pem
 crash.log
+
+# Sensitive files
+*.pem
+*.key
+terraform.tfvars
+*.auto.tfvars
+
+# Local files
+.DS_Store
